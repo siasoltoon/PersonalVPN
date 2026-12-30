@@ -1,0 +1,24 @@
+# Real WireGuard configuration and generated client profiles
+*.conf
+!config/*.example.conf
+*.conf.bak
+*.conf.old
+*.private
+*.key
+*.preshared
+*.qr
+*.png
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+secrets/
+private/
+clients/generated/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
